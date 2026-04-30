@@ -1,0 +1,6 @@
+{
+  "name": "Rakta-Seva Connect",
+  "description": "A life-saving bridge connecting blood donors, patients, and hospitals during medical emergencies.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
